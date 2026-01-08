@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 2 Details</title>
+
+    
+    <link rel="stylesheet" href="style.css">
+
+    
+    <style>
+        
+        main {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        
+        .content-box {
+            background-color: rgb(255, 255, 255);
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        body.dark {
+            background-color: #d41919;
+            color: #f5f5f5;
+        }
+        
+        body.dark .content-box {
+            background-color: #0b4109;
+        }
+        
+        body.dark header,
+        body.dark footer {
+            background-color: #0b4109;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background-color: #333;
+            color: white;
+        }
+
+        
+        .project-images img {
+            width: 100%;
+            margin-top: 1rem;
+            border-radius: 6px;
+        }
+
+        
+        .back-link {
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 1rem;
+        }
+
+        section h2 {
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 0.5rem;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .title-icon {
+            font-size: 2.5rem;
+            line-height: 1;
+            display: flex;
+            align-items: center;
+        }
+
+        .nature-title .title-icon {
+            color: #5fa15f;
+            filter: drop-shadow(0 0 3px rgba(86, 227, 86, 0.623));
+        }
+
+    </style>
+</head>
+
+<body>
+    
+    <header>
+        <nav>
+            
+            <h2 class="section-title nature-title">
+                <span class="title-icon">
+                    🎄
+                </span>
+                Project 2 Details
+            </h2>
+
+
+            
+            <button id="toggleTheme">🌙 Christmas color</button>
+        </nav>
+    </header>
+
+    <main>
+        
+        <a href="index.html" class="back-link">← Back to main page</a>
+
+        
+        <section class="content-box">
+            <h2>Project name:Urban Scenery</h2>
+
+            <div class="project-images">
+                <img src="images/Project2-1inside.jpg.jpg" alt="Project 2-1 inside page">
+                <img src="images/Project2-2inside.jpg.jpg" alt="Project 2-2 inside page">
+            </div>
+        </section>
+
+        
+        <section class="content-box">
+            <h2>Photos Introduction</h2>
+            <p>
+                The first picture was taken around 10:30 in the morning. 
+                The bright sunlight and the curling smoke intertwined, creating a beautiful light field.
+                The second picture was taken around 10:00 p.m. 
+                The Edinburgh Castle and the Scottish National Gallery added colorful lights to the city.
+            </p>
+        </section>
+
+        
+        <section class="content-box">
+            <h2>Location of the shooting</h2>
+            <ul>
+                <li>The Glasgow Necropolis</li>
+                <li>Near Scott Monument</li>
+            </ul>
+        </section>
+    </main>
+
+    
+    <footer>
+        <p>© 2026 Shangxuan Hu (Tommy)</p>
+    </footer>
+
+    
+    <script>
+        const toggleBtn = document.getElementById("toggleTheme");
+        toggleBtn.addEventListener("click", () => {
+            document.body.classList.toggle("dark");
+        });
+    </script>
+</body>
+</html>

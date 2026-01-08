@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 1 Details</title>
+
+    
+    <link rel="stylesheet" href="style.css">
+
+    
+    <style>
+        
+        main {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        
+        .content-box {
+            background-color: rgb(255, 255, 255);
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        body.dark {
+            background-color: #eaa11a;
+            color: #f5f5f5;
+        }
+        
+        body.dark .content-box {
+            background-color: #260742;
+        }
+        
+        body.dark header,
+        body.dark footer {
+            background-color: #260742;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background-color: #333;
+            color: white;
+        }
+
+        
+        .project-images img {
+            width: 100%;
+            margin-top: 1rem;
+            border-radius: 6px;
+        }
+
+        
+        .back-link {
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 1rem;
+        }
+
+        section h2 {
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 0.5rem;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .title-icon {
+            font-size: 2.5rem;
+            line-height: 1;
+            display: flex;
+            align-items: center;
+        }
+
+        .tech-title .title-icon {
+            color: #00eaff;
+            filter: drop-shadow(0 0 4px rgba(0, 234, 255, 0.6));
+        }
+
+
+
+    </style>
+</head>
+
+<body>
+    
+    <header>
+        <nav>
+            
+            <h1 class="section-title tech-title">
+                <span class="title-icon">💻</span>
+                Project 1 Details
+            </h1>
+
+
+            
+            <button id="toggleTheme">🌙 Honey and berry color</button>
+        </nav>
+    </header>
+
+    <main>
+        
+        <a href="index.html" class="back-link">← Back to main page</a>
+
+        
+        <section class="content-box">
+            <h2>Project name: Web pages and mini-games code (for display only)</h2>
+
+            <div class="project-images">
+                <img src="images/Project1inside.jpg.jpg" alt="Project 1-1 inside page">
+                <img src="images/Project1-2inside.jpg.jpg" alt="Project 1-2 inside page">
+            </div>
+        </section>
+
+        
+        <section class="content-box">
+            <h2>Project Introduction</h2>
+            <p>
+                The first picture depicts a small ball-chasing game. 
+                The player controls the blue ball to avoid obstacles in front and evade the pursuit of the red ball.
+                The item in the second picture is a small adventure-themed game. 
+                This picture shows the conditions for players to kill the small monsters, 
+                the conditions for the small monsters to kill the players, 
+                as well as the conditions for players to trigger the climbing ladder.
+            </p>
+        </section>
+
+        
+        <section class="content-box">
+            <h2>Technologies used</h2>
+            <ul>
+                <li>HTML / CSS / JavaScript</li>
+                <li>Unity Visual Programming</li>
+            </ul>
+        </section>
+    </main>
+
+    
+    <footer>
+        <p>© 2026 Shangxuan Hu (Tommy)</p>
+    </footer>
+
+    
+    <script>
+        const toggleBtn = document.getElementById("toggleTheme");
+        toggleBtn.addEventListener("click", () => {
+            document.body.classList.toggle("dark");
+        });
+    </script>
+</body>
+</html>
+
+
+
